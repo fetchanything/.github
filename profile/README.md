@@ -9,6 +9,22 @@
 
 ---
 
+## Quick Start (Just Paste & Run — No Pre-Setup Required)
+
+Paste **this single prompt** (Skill URL + any task) straight into **Claude Code, Codex, or Cursor**:
+
+```text
+Use https://api.fetchanything.dev/skills/query-api/en/SKILL.md to check what users on TikTok, Reddit, and YouTube praised and complained about Owala water bottles over the past 30 days.
+```
+
+- **First time?** Your agent automatically offers to connect FetchAnything and gives you a one-click browser **Authorize** link (**`$1.00` free credit** added on first Google sign-in, no card needed).
+- **Or install permanently via MCP** (also auto-generates a sign-in link on first call):
+  ```bash
+  claude mcp add fetchanything -- npx -y fetchanything-mcp
+  ```
+
+---
+
 ## Coverage Across 5 Major Data Domains
 
 | Domain | Platforms & Capabilities | Typical Per-Call / Run Cost |
@@ -18,15 +34,3 @@
 | **E-Commerce & Marketplaces** | Amazon Products, Verified Reviews & ASIN Rankings, TikTok Shop, Google Shopping | `$0.01 – $0.07` |
 | **B2B Company & Lead Intelligence** | Decision-Maker Lookup, Verified Work Emails (`Hunter`), Hiring Signals, Technographics | `$0.01 – $0.16` |
 | **Finance, Equities & Blockchain / DeFi** | Equities & FX (`Alpha Vantage`), Protocol TVL, Yields, Fees & Stablecoins (`DeFiLlama`), Multi-Chain RPC (`dRPC`) | `Free – $0.005` |
-
----
-
-## Quick Start (30 Seconds)
-
-```bash
-# Authorize your machine in browser & claim $1.00 free welcome credit (no card required)
-curl -fsSL https://fetchanything.dev/setup.sh | sh
-
-# Connect to Claude Code via MCP (or paste https://api.fetchanything.dev/skills/query-api/en/SKILL.md)
-claude mcp add fetchanything -- npx -y fetchanything-mcp
-```
