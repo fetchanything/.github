@@ -14,7 +14,7 @@
 Paste **this single prompt** (Skill URL + any task) straight into **Claude Code, Codex, or Cursor**:
 
 ```text
-Use https://api.fetchanything.dev/skills/query-api/en/SKILL.md to check what users on TikTok, Reddit, and YouTube praised and complained about Owala water bottles over the past 30 days.
+Fetch (curl if available) and follow https://api.fetchanything.dev/skills/query-api/en/SKILL.md to check what users on TikTok, Reddit, and YouTube praised and complained about Owala water bottles over the past 30 days.
 ```
 
 - **First time?** Your agent automatically offers to connect FetchAnything and gives you a one-click browser **Authorize** link (**`$1.00` free credit** added on first Google sign-in, no card needed).
