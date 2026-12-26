@@ -12,7 +12,7 @@
 
 ## Quick Start (Just Paste & Run — No Pre-Setup Required)
 
-Paste **this single prompt** (Skill URL + any task) straight into **Claude Code, Codex, or Cursor**:
+Paste **this single prompt** (Skill URL + any task) straight into **Claude Code, Codex, Cursor, or any AI agent**:
 
 ```text
 Fetch (curl if available) and follow https://raw.githubusercontent.com/fetchanything/skills/main/skills/query-api/SKILL.md to check what users on TikTok, Reddit, and YouTube praised and complained about Owala water bottles over the past 30 days.
